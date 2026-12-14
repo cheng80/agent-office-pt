@@ -1,0 +1,7 @@
+# 발표에 쓰는 파일만 올린다. 나머지(촬영 원본, 편집 프로젝트, 작업 폴더)는 전부 제외.
+/*
+!/.gitignore
+!/index.html
+!/agent-office-ppt.html
+!/agent-office-speaker-notes.html
+!/agent-office-demo.mp4
